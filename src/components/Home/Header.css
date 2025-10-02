@@ -1,0 +1,61 @@
+header{
+    background: url('../../../assets/home.png') right no-repeat;
+    background-size: cover;
+    width: 100%;
+    text-align: left;
+    height: auto;
+    overflow: hidden;
+    max-width: 100%;
+    padding: 25px 0px;
+    margin-top: 0px;
+}
+header .row{
+    margin: 50px 0px;
+}
+
+header h2{
+    color: #861e36;
+    font-size: 55px;
+    line-height: 60px;
+    font-weight: bold;
+    width: 80%;
+}
+
+header p{
+    color: #333;
+    margin: 15px 0px;
+}
+
+header button{
+    width: 150px;
+    height: 50px;
+    background-color: #861e36;
+    text-align: center;
+    color: white;
+    border: 1px solid #861e36;
+    box-sizing: border-box;
+    margin: 20px 10px 20px 0px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+header button:last-of-type{
+    background-color: white;
+    color: black;
+}
+
+header button:hover{
+    transition: .2s ease-in-out;
+}
+
+header button:first-of-type:hover{
+    background-color: white;
+    color: #861e36;
+}
+
+header button:last-of-type:hover{
+    background-color: #861e36;
+    color: white;
+}
+
+

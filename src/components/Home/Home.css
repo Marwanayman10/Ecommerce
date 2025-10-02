@@ -1,0 +1,496 @@
+.numbers {
+  background-color: #ab3550;
+  padding: 25px 0px;
+  max-width: 100%;
+  height: auto;
+  text-align: center;
+  overflow: hidden;
+}
+
+.numbers .row {
+  margin: 10px 0px;
+}
+
+.numbers h2 {
+  font-size: 50px;
+  font-weight: bold;
+  margin: 10px 0px;
+  color: white;
+}
+
+.numbers h6 {
+  text-transform: uppercase;
+  color: white;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* css to pride section and ingredients*/
+
+.pride {
+  background-color: transparent;
+  padding: 25px 0px;
+  max-width: 100%;
+  height: auto;
+  overflow: hidden;
+  margin-top: 60px;
+}
+
+.pride img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.pride h2 {
+  font-size: 35px;
+  font-weight: bold;
+  width: 80%;
+  margin: 10px 0px;
+  color: #77132b;
+  line-height: 50px;
+}
+
+.pride p {
+  font-size: 16px;
+  line-height: 28px;
+  color: #333;
+  margin-top: 15px;
+}
+
+.pride button {
+  background-color: #a82d49;
+  border: 1px solid #a82d49;
+  box-sizing: border-box;
+  width: 140px;
+  height: 40px;
+  text-align: center;
+  margin-top: 20px;
+  transition: 0.2s ease;
+}
+
+.pride button a {
+  display: block;
+  color: white;
+  text-decoration: none !important;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.pride button:hover a {
+  color: #77132b;
+}
+
+.pride button:hover {
+  background-color: white;
+}
+
+/* start css to the ingredients section */
+
+.ingredients {
+  text-align: left;
+  background-color: transparent;
+  padding: 25px 0px;
+  max-width: 100%;
+  height: auto;
+  overflow: hidden;
+  margin-top: 60px;
+}
+
+.ingredients ul {
+  padding: 0px;
+}
+
+.ingredients ul li {
+  list-style-type: square;
+  color: #333;
+  margin-top: 10px;
+}
+
+.ingredients img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+
+.ingredients h2 {
+  font-size: 35px;
+  font-weight: bold;
+  width: 80%;
+  margin: 10px 0px;
+  color: #77132b;
+  line-height: 50px;
+  text-transform: capitalize;
+}
+
+.ingredients p {
+  font-size: 16px;
+  line-height: 28px;
+  color: #333;
+  margin-top: 15px;
+}
+
+.ingredients button {
+  background-color: #a82d49;
+  border: 1px solid #a82d49;
+  box-sizing: border-box;
+  width: 140px;
+  height: 40px;
+  text-align: center;
+  margin-top: 20px;
+  transition: 0.2s ease;
+}
+
+.ingredients button a {
+  display: block;
+  color: white;
+  text-decoration: none !important;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.ingredients button:hover a {
+  color: #77132b;
+}
+
+.ingredients button:hover {
+  background-color: white;
+}
+
+/* start css to the paralex section */
+
+.paralex {
+  background: url(../../assets/01.jpg) center no-repeat;
+  background-size: cover;
+  width: 100%;
+  height: auto;
+  padding: 30px 0px;
+  text-align: center;
+}
+
+.paralex .row {
+  margin: 50px 0;
+}
+
+.paralex h2 {
+  font-size: 35px;
+  font-weight: bold;
+  width: 100%;
+  margin: 10px 0px;
+  color: #77132b;
+  line-height: 50px;
+  text-transform: capitalize;
+  margin: 20px 0px;
+}
+
+.paralex p {
+  color: #ccc;
+  margin: 20px 0px;
+  line-height: 32px;
+}
+
+.paralex a {
+  color: #640e22;
+  font-size: 20px;
+  margin: 20px 0px;
+  text-decoration: none !important;
+}
+
+/* start css to the blogs section  */
+
+.blogs {
+  margin-top: 50px;
+  padding: 25px 0px;
+  overflow: hidden;
+  width: 100%;
+  height: auto;
+}
+
+.blogs .row:first-child {
+  text-align: center;
+  margin: 25px 0px;
+}
+
+.blogs h2 {
+  font-size: 45px;
+  font-weight: bold;
+  width: 100%;
+  margin: 10px 0px;
+  color: #77132b;
+  line-height: 50px;
+  text-transform: capitalize;
+  margin: 20px 0px;
+}
+
+.blogs p {
+  font-size: 16px;
+  line-height: 28px;
+  color: #333;
+  margin-top: 15px;
+}
+
+.blogs .box {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  overflow: hidden;
+  border: 1px solid #f6f6f6;
+  box-sizing: border-box;
+  margin-top: 10px 0px;
+  border-radius: 5px;
+}
+
+.blogs .box img {
+  max-width: 100%;
+  width: 400px;
+  height: 300px;
+  object-fit: cover;
+}
+
+.blogs .box h5 {
+  color: #77132b;
+  text-transform: capitalize;
+  font-size: 22px;
+  margin: 15px 0px;
+}
+
+.blogs .box span {
+  display: block;
+  color: #131313a3;
+  font-size: 16px;
+  margin: 10px 0px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.blogs .box h6 {
+  color: #801b32;
+  font-size: 25px;
+}
+
+.blogs button {
+  width: 140px;
+  height: 40px;
+  text-align: center;
+  background-color: #740c24;
+  border: 1px solid #740c24;
+  box-sizing: border-box;
+  margin: 10px 0px;
+  transition: 0.3s ease-in-out;
+}
+
+.blogs button a {
+  color: white;
+  text-transform: uppercase;
+  font-size: 15px;
+  font-weight: bold;
+  text-decoration: none !important;
+  letter-spacing: 1px;
+}
+
+.blogs button:hover {
+  background-color: transparent;
+}
+
+.blogs button:hover a {
+  color: #740c24;
+}
+
+/* start css to the slider section  */
+
+.slider {
+  background-color: #a82d49;
+  border: 1px solid #a82d49;
+  width: 100%;
+  max-width: 100%;
+  text-align: center;
+  padding: 50px 0px;
+}
+
+.slider .carousel {
+  background-color: #fff;
+  margin: 40px 0px;
+  border: 1px solid #fff;
+  box-sizing: border-box;
+  border-radius: 10px;
+  padding: 25px 0px;
+}
+
+.slider img {
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  margin: 20px 0px;
+  margin-bottom: 150px;
+  cursor: pointer;
+}
+.slider .carousel-caption {
+  color: #212121;
+  font-size: 17px;
+  line-height: 30px;
+}
+.slider .carousel-caption h3,
+p {
+  color: #77132b;
+  margin: 15px 0px;
+  text-transform: uppercase;
+  font-size: 19px;
+}
+
+.slider h2 {
+  text-transform: uppercase;
+  color: #fff;
+}
+
+/* start css to the freq section  */
+
+.freq {
+  margin-top: 50px;
+  padding: 25px 0px;
+  overflow: hidden;
+  width: 100%;
+  height: auto;
+  border: 1px solid white;
+}
+
+.freq h2 {
+  text-align: center;
+  padding: 22px 0px;
+  color: #640e22;
+  text-transform: capitalize;
+  font-size: 33px;
+  margin-bottom: 35px;
+}
+
+.freq h3 {
+  font-size: 20px;
+  padding: 10px 5px;
+}
+
+.freq p {
+  text-transform: lowercase;
+  color: #333;
+}
+
+/* start css to the space section */
+
+.space {
+  background: url(../../assets/b2.jpg);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 100%;
+  max-width: 100%;
+  height: 150px;
+  padding: 30px 0px;
+  text-align: center;
+  align-items: center;
+  justify-content: center;
+  margin: 80px 0;
+  opacity: 0.9;
+}
+
+.space h2 {
+  font-size: 25px;
+  font-weight: bold;
+  width: 100%;
+  margin: 10px 0px;
+  color: #4b111c;
+  line-height: 40px;
+  margin: -3px 0px;
+  text-transform: lowercase;
+}
+
+.space button {
+  width: 140px;
+  height: 40px;
+  text-align: center;
+  background-color: #740c24;
+  border: 1px solid #740c24;
+  box-sizing: border-box;
+  margin: 10px 0px;
+  transition: 0.3s ease-in-out;
+  color: white;
+}
+
+.space button:hover {
+  background-color: transparent;
+}
+
+.space button:hover a {
+  color: #740c24;
+}
+
+
+/*  start css to the space section */
+
+.btn.subscribe-btn {
+    background-color: #a54157; 
+    border-color: #a54157;
+    color: white; 
+}
+
+.btn.subscribe-btn:hover {
+    background-color: #740c24; 
+    border-color: #740c24;
+    color: white;
+}
+
+.log h2{
+  margin-top: 5px;
+} 
+
+.log p{
+text-transform: lowercase;
+}
+
+.log input:hover{
+  border: 1px solid #333;
+}
+
+/*  start css to the footer section */
+
+.foodera-footer {
+    background-color: #95213a;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 14px;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.footer-links a:hover {
+    color: #f7f7f7;
+    text-decoration: underline;
+}
+
+.social-icons {
+    margin-bottom: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 20px;
+    margin: 0 10px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: #f0f0f0;
+}
+
+.copyright-text {
+    font-size: 12px;
+    margin: 0;
+    color: #f7f7f7;
+}
