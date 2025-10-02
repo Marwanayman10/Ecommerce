@@ -3,7 +3,7 @@ import Header from "./Header";
 import "./Home.css";
 import prideimg from "./../../assets/1.png";
 import ingredients from "./../../assets/2.png";
-import Data from "../data";
+import Data from "../Data";
 import { Carousel } from "react-bootstrap";
 import img from "../../assets/me.jpg";
 import img1 from "../../assets/me.jpg";
